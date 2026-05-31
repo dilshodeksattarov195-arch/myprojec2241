@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authsecrypt",
+        "uuid": 8123625,
+        "checksum": "c1dd52"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
